@@ -11,6 +11,6 @@ jobs:
   container:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: docker build -f containers/model/Dockerfile -t burnament-model:test .
       - run: docker run --rm burnament-model:test
