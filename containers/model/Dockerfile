@@ -1,5 +1,5 @@
 # Replace/extend this runtime with each model's licensed dependencies.
-FROM python:3.12-slim
+FROM python:3.15-slim
 WORKDIR /app
 COPY pyproject.toml ./
 COPY src ./src
