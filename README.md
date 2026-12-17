@@ -31,7 +31,7 @@ eligible for tournament analysis.
 | `infra/` | Cloud execution and data lake conventions |
 | `docs/` | Human-readable website source |
 
-Start with [the model onboarding guide](docs/getting-started.md), then implement the
+Start with [template adoption](docs/template-setup.md), [shared data access](docs/data-commons.md) and [the model onboarding guide](docs/getting-started.md), then implement the
 [adapter and comparison contract](docs/contract.md). See [operations](docs/operations.md)
 for CI, cloud, security and template maintenance. Decisions are in [CHANGELOG.md](CHANGELOG.md).
 
@@ -45,3 +45,5 @@ Tournament direction comes from the separate
 [administration repository](https://github.com/Burnament/administration-). See
 [request/return coordination](docs/coordination.md) and the
 [historical ELMFIRE importer](docs/elmfire-import.md).
+
+`config/model.json` records explicit readiness and source pins. Preview model/site/agent identity setup with `python automation/configure_model.py --model-id your-model --name "Your Model"`; add `--apply` after reviewing its file list. Existing examples remain synthetic.

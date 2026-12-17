@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": null,
+  "status": "not-configured",
+  "source_repository": null,
+  "engine_commit": null,
+  "scope": "No engine installed or native case configured",
+  "native_case": null,
+  "benchmark_ready": false,
+  "parameter_inventory_complete": false,
+  "accepted_runs": 0
+}

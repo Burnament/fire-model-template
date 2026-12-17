@@ -57,3 +57,29 @@
 
 ## Decision Logging
 - Reflect meaningful structural, architectural, documentation, data-source, or design decisions in changelog, dev log, roadmap, or equivalent history files when appropriate.
+
+
+## Burnament agent readiness
+- Repository role: The minimal shared starter for future repositories. Preserve generic contracts and agent-readiness scaffolding; do not impersonate a real fire model.
+- Organization front door and agent map: https://burnament.github.io/public_dashboard/agents/
+- Canonical local agent instructions are in this `AGENTS.md`; `agent.md` is a discovery pointer.
+- Before changing files, inspect repository status, this guide, local docs and existing prompt logs.
+- Preserve user changes and repository history. Do not force-push, reset, silently overwrite results or invent execution evidence.
+- Add a structured, sanitized record to `PROMPT_LOG.jsonl` for substantive AI work. Include the task summary, actual affected paths, validation, outcome and human-review state.
+- Log prompt summaries, not verbatim private conversations. Exclude credentials, personal information, unpublished manuscript text and restricted inputs. Do not guess the model name, tokens, costs, time savings or scientific effect.
+- Keep prompt logs append-only. Record corrections as new entries referencing the prior entry in the summary; never rewrite history to imply a different outcome.
+- Mark tests and human review accurately. A passing software check does not establish fire-model accuracy or human approval.
+- Shared CI/CD definitions live in Burnament/administration-. Model/scoring/public-site source remains owned here. Changes to shared contracts require administration review.
+- Follow `docs/agents.md` for handoff and prompt-log format; use repository-relative artifact paths and UTC timestamps.
+
+
+## Template adoption and shared data
+- Use config/model.json to record identity, exact source pins and measured readiness; unknown capabilities stay unknown.
+- Use Burnament/data_supply for shared source discovery, bounded streams, requirements and subset receipts; each model owns native transformations.
+- Keep examples synthetic. A runnable contract container is not an engine runner, and normalization is not simulation.
+- Never feed future reference polygons or completed-fire normalization into predictive inputs.
+- Preserve template history and inherited prompt logs. Append new model records after adoption; do not relabel historic template work as model execution.
+- Follow docs/template-setup.md for adoption order. Publish admin-owned workflow definitions before adopting their callers; pin reviewed workflow/data revisions for campaigns.
+
+## Tournament rules discovery
+- Read `docs/tournament-rules.md` and `config/tournament-rules.json` before preparing entries. Follow the authoritative administration rulebook and campaign-pinned digest. Proposed rules and smoke checks do not confer ranking eligibility.

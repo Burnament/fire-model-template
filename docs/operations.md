@@ -17,10 +17,12 @@ are integration work, not running services supplied by this template.
 
 ## CI and delivery
 
-Pull requests and pushes run Python 3.11–3.13 tests, enforce 90% shared-tool coverage,
-normalize the synthetic example and build the site with strict link checks. A separate
-workflow builds and smoke-tests the non-root container. Pages deployment builds the docs
-from `main`. Monthly grouped dependency update PRs cover Python, Actions and Docker.
+Shared CI/CD definitions are maintained in `Burnament/administration-`; local thin
+callers retain this repository’s source and Pages ownership. Publish the admin reusable
+workflows before adopting callers. The public project front door is
+[public_dashboard](https://burnament.github.io/public_dashboard/).
+
+Pull requests and manual checks use the administration-owned quality workflow. Main-branch Pages builds run the repository tests, prompt-log validation and rule-copy checks before deployment. These are complementary gates rather than two full push-triggered test runs. Model contract containers use the shared smoke definition; analytics/dashboard container checks are manual. Container smoke is not native engine validation.
 
 Require the CI checks in branch protection. Enable dependency review/security alerts,
 restrict Actions permissions, and choose release/image signing and vulnerability scanning
@@ -68,3 +70,7 @@ repository. This worker receives pinned versioned requests and returns named art
 see [coordination](coordination.md). Do not make this repository's schema edits the
 unreviewed organization default. The historical arrival importer is documented
 [separately](elmfire-import.md); existing proposal files remain the provenance source.
+
+## Shared worker and container definitions
+
+The template now delegates container smoke checks and pinned normalization workers to admin-owned `model-container.yml` and `model-worker.yml`, alongside quality and Pages callers. Publish the administration definitions first; see [adoption order](template-setup.md). Use [data_supply](data-commons.md) for bounded shared inputs.

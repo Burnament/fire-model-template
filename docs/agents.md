@@ -38,3 +38,7 @@ next owner. Model execution stays with model repos; orchestration/acceptance wit
 administration; statistics with analytics; public presentation with `public_dashboard`.
 A cross-repository implementation should include a separate record in each affected
 repo. Logs start at protocol adoption; missing earlier history is not evidence of no AI use.
+
+## Data and template adoption
+
+Use [the data commons](data-commons.md) for sources, requirements and bounded access. Follow [template adoption](template-setup.md) for explicit identity/readiness and shared-workflow rollout. Leave scientific capability and execution status unknown until supported by model-specific artifacts.

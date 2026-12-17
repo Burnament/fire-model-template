@@ -67,3 +67,6 @@ build/
 /results/*
 !/results/README.md
 .playwright-mcp/
+
+# Native cache and local exploration inputs
+.local/

@@ -4,6 +4,17 @@
 
 - Include the agent pointer, handoff guide and prompt log in fresh checkouts for organization validation.
 
+## 2026-12-05 — Model starter readiness
+
+- Preserved existing agent/CI rollout work; added explicit model/readiness metadata, previewable identity setup, data-commons integration, evidence-oriented adoption/PR guidance and admin-owned worker/container callers. Synthetic fixtures and shared contracts remain intact. Hosted rollout and native engine validation remain pending.
+
+## Repository roles and agent readiness — 2026-12-04
+
+- Define repository ownership, canonical agent guidance, discovery pointer and append-only public prompt-log conventions.
+- Adopt admin-owned reusable quality checks and Pages delivery while retaining independently managed repository documentation.
+- Link public project communication to `public_dashboard`; keep model/evaluation/operations responsibilities separate.
+- Record validation honestly in prompt logs; no scientific evidence or historical AI use is invented.
+
 ## 0.1.0 — 2026-12-04
 
 - Recast the OASIS documentation starter as a generic Burnament model repository template.
@@ -31,3 +42,15 @@
   blocking verification of actual legacy rasters and their original metadata.
 - Extend shared tests to 47 cases, with 96% coverage, including request/return rejection and
   a known raster fixture. No remote dispatch, cloud provision or repository push performed.
+
+## 2026-12-05 — Tournament and native entry points
+
+- Added versioned official-rulebook discovery and an unconfigured native measurement entry point; adoption fills the native model identity without claiming execution.
+
+## 2026-12-05 — Arena goals and offline rules
+
+- Linked the community-facing benchmark goals and added/synchronized the full generated offline rulebook with content digests. Rules and rights remain under review.
+
+## 2026-12-05 — Organization cleanup
+
+Matched all 17 organization repositories to the role registry; applied scoped workflow/role cleanup, native-cache context exclusions, unused site-payload exclusions and ownership/status documentation corrections. Preserved source history, contract snapshots, offline rules and scientific artifacts. Model workers now delegate centrally; data supply no longer has a model executor. PR/manual CI and main Pages divide quality work; hosted rollout remains pending.

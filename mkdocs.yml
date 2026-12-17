@@ -1,6 +1,13 @@
 site_name: Burnament
 site_description: Reproducible fire models, shared perimeter evidence.
 nav:
+  - Benchmark goals: benchmark-goals.md
+  - Tournament rules: tournament-rules.md
+  - Native execution: native.md
+  - Adopt this template: template-setup.md
+  - Model integration record: model.md
+  - Shared data commons: data-commons.md
+  - Agents: agents.md
   - Overview: index.md
   - Get started: getting-started.md
   - Shared contract: contract.md
@@ -26,3 +33,9 @@ extra_css:
   - stylesheets/extra.css
 plugins:
   - search
+
+# Keep inherited concept/brand artwork in Git history, out of current site payloads.
+exclude_docs: |
+  assets/hero.jpg
+  assets/esiil_content/
+  assets/README.md

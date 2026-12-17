@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "template",
+  "model_id": null,
+  "display_name": "Fire model template",
+  "repository": "Burnament/fire-model-template",
+  "contract_version": "1.0.0",
+  "engine": {
+    "source_url": null,
+    "commit": null,
+    "license": null
+  },
+  "data_commons": {
+    "repository": "Burnament/data_supply",
+    "commit": null
+  },
+  "readiness": {
+    "native_runner": false,
+    "upstream_reference_case": false,
+    "accepted_tournament_run": false
+  },
+  "capabilities": []
+}

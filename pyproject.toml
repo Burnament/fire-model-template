@@ -23,5 +23,5 @@ where = ["src"]
 firebench = ["schemas/*.json"]
 
 [tool.pytest.ini_options]
-addopts = "--cov=firebench --cov=elmfire_adapter --cov-report=term-missing --cov-fail-under=90"
+addopts = "--cov=automation --cov=firebench --cov=elmfire_adapter --cov-report=term-missing --cov-fail-under=90"
 testpaths = ["tests"]
