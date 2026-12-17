@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 — Agent discovery
+
+- Include the agent pointer, handoff guide and prompt log in fresh checkouts for organization validation.
+
 ## 0.1.0 — 2026-12-04
 
 - Recast the OASIS documentation starter as a generic Burnament model repository template.
